@@ -2,6 +2,12 @@
 
 I am currently doing R&D at **SB Intuitions** (2026-present), focusing on **accelerating and smoothing robot policies**.
 
+## Recent Papers
+
+- <u>Takuya Hiraoka</u>, Gang Yan, Yang Chen, Motoki Omura, Hideyuki Ichiwara, Shuhei Watanabe, Hirokazu Ishida.  
+  [**How Smooth Can Real-Time Action Chunking Be? Success--Smoothness Trade-offs of Inference-Time Guidance**](https://arxiv.org/abs/2612.10747)  
+  arXiv:2612.10747, 2026
+
 ## Recent Demo Videos
 
 ### Box Assembling
